@@ -5,7 +5,13 @@
   * Actors - User
 * As a user: I want to reschedule my booking
   * Actors - User, Support
+
 # State Diagram
+
+# Activity Diagram
+
+# Database Diagram
+![Database](https://github.com/csis-3275/room-booking-app/blob/imageFolder/image/Database%20Diagram.png)
 
 # Metrics and Measurements
 * Number of issues completed
