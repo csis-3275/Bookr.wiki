@@ -1,6 +1,6 @@
 # CRC Cards
 [CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
-
+![CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 # Use Case
 * As a user: I want to book a room
   * Actors - User
