@@ -1,4 +1,5 @@
 # CRC Cards
+![CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 
 # Use Case
 * As a user: I want to book a room
@@ -8,6 +9,7 @@
 
 # State Diagram
 ![State Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration1_StateDiagram.PNG)
+
 # Activity Diagram
 
 # Database Diagram
