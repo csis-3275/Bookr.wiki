@@ -16,7 +16,7 @@
 ![Database](https://github.com/csis-3275/room-booking-app/blob/develop/image/Database%20Diagram.png)
 
 # Metrics and Measurements
-* Number of issues completed
+* Over 90% of issues completed
 * Completion if Iteration 1
 * Completion of 2 use cases
 * Working demo to show
