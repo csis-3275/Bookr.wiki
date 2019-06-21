@@ -9,6 +9,8 @@
 ![State Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration1_StateDiagram.PNG)
 
 # Activity Diagram
+![Activity Diagram 1](https://github.com/csis-3275/room-booking-app/blob/develop/image/Activity_Diagram1.png)<br/>
+![Activity Diagram 2](https://github.com/csis-3275/room-booking-app/blob/develop/image/Activity_Diagram2.PNG)
 
 # Database Diagram
 ![Database](https://github.com/csis-3275/room-booking-app/blob/develop/image/Database%20Diagram.png)
