@@ -1,10 +1,9 @@
 # CRC Cards
 [CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 # Use Case
-* As a user: I want to book a room
-  * Actors - User
-* As a user: I want to reschedule my booking
-  * Actors - User, Support
+[Use Case 1](https://github.com/csis-3275/room-booking-app/blob/develop/documents/Use_Case_1.docx)<br/> 
+[Use Case 2](https://github.com/csis-3275/room-booking-app/blob/develop/documents/Use_Case_2.docx)<br/> 
+![Use Case Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Use_Case.PNG) 
 
 # State Diagram
 ![State Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration1_StateDiagram.PNG)
