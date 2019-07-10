@@ -2,6 +2,7 @@
 
 # Use Cases
 [Use Case 1 - Cancel Reservation](https://github.com/csis-3275/Bookr/blob/develop/documents/Use_Case_1.docx)
+<br/>
 [Use Case 2 - Sign up and Log In](https://github.com/csis-3275/Bookr/blob/develop/documents/Use_Case_2.docx)
 ![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
 # State Diagrams
