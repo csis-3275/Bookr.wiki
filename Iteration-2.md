@@ -1,7 +1,7 @@
 # CRC Cards
 
 # Use Cases
-
+[Use case 1 - cancel reservation](https://github.com/csis-3275/Bookr/blob/develop/documents/Use_Case_1.docx)
 # State Diagrams
 ![Cancel Reservation](https://github.com/csis-3275/room-booking-app/blob/develop/image/Cancel_Reservation_Diagram.PNG)<br/>
 ![Register Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Register_Diagram.PNG)<br/>
