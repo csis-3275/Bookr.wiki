@@ -5,7 +5,7 @@
 [Use Case 4 - User wants to sign up and log in ](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/Iteration2_Use_Case_2.docx)
 ![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
 # State Diagrams
-![Cancel Reservation](https://github.com/csis-3275/room-booking-app/blob/develop/image/Cancel_Reservation_Diagram.PNG)<br/>
+![Cancel Reservation](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_ReservDelete_SateDiagramPNG.PNG)<br/>
 ![Register Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Register_Diagram.PNG)<br/>
 # Activity Diagrams
 ![Cancel Booking](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration2_ActivityDiagram_CancelBooking.PNG)</br>
