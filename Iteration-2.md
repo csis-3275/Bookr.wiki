@@ -15,7 +15,7 @@
 # Sequence Diagrams
 
 # Risk Register
-
+[Risk Register](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/Risk%20Register.xlsx)
 # Blackbox Testing
 
 # Metrics and Measurements
