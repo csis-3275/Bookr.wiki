@@ -19,3 +19,16 @@
 # Blackbox Testing
 
 # Metrics and Measurements
+Metrics 1. Issues assigned under a team member's name
+Metrics 2. Fixed bugs and time spent on them
+Metrics 3. Use cases
+
+<Performance and analysis on measurement for Iteration 2>
+* Over 90% of issues completed
+* Bugs in the previous version fixed
+* Completion of 2 use cases
+
+<Goals for Iteration 3>
+* Implement 2 more use cases
+* fix bugs existing in the current version of the project, and enhance the code quality
+
