@@ -11,7 +11,7 @@
 ![Cancel Booking](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration2_ActivityDiagram_CancelBooking.PNG)</br>
 ![SignUp Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration2_ActivityDiagram_SignUp.PNG)</br>
 # Database Diagrams
-
+![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
 # Sequence Diagrams
 [Iteration1 : Create Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/CreateReservation_SequenceDiagram.simp) <br/>
 [Iteration1 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/DeleteReservation_SequenceDiagram.simp) <br/>
