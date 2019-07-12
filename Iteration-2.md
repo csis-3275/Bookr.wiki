@@ -13,10 +13,10 @@
 # Database Diagrams
 
 # Sequence Diagrams
-[Iteration1 : Create Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/CreateReservation_SequenceDiagram.simp)
-[Iteration1 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/DeleteReservation_SequenceDiagram.simp)
-[Iteration2 : Sign Up and Edit Profile Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/SignUp_Edit_SequenceDiagram.simp)
-[Iteration2 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/UpdateReservation_SequenceDiagram.simp)
+[Iteration1 : Create Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/CreateReservation_SequenceDiagram.simp) <br/>
+[Iteration1 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/DeleteReservation_SequenceDiagram.simp) <br/>
+[Iteration2 : Sign Up and Edit Profile Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/SignUp_Edit_SequenceDiagram.simp) <br/>
+[Iteration2 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/UpdateReservation_SequenceDiagram.simp) <br/>
 
 # Risk Register
 [Risk Register](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/Risk%20Register.xlsx)
