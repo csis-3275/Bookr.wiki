@@ -1,13 +1,13 @@
 # CRC Cards
 [CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 # Use Cases
-
+![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
 # State Diagrams
 
 # Activity Diagrams
 
 # Database Diagrams
-
+![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
 # Sequence Diagrams
 
 # Risk Register
