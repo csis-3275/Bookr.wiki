@@ -33,3 +33,4 @@ Reservation Unit Test<br>
 * Over 90% of issues completed
 * Bugs in the previous version fixed
 * Completion of 2 use cases
+Goal: completion of all 6 use cases, functional webapp
