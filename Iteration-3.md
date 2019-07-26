@@ -9,8 +9,6 @@
 
 # Database Diagrams
 ![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
-# Sequence Diagrams
-
 # Whitebox Testing
 
 # Security Risk Analysis
