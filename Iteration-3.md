@@ -30,4 +30,6 @@ Reservation Unit Test<br>
 # Security Risk Analysis
 [Security Risk Analysis](https://github.com/csis-3275/Bookr/blob/iteration3/reservation/documents/Security_Risk_Analysis.docx)
 # Metrics and Measurements
-
+* Over 90% of issues completed
+* Bugs in the previous version fixed
+* Completion of 2 use cases
