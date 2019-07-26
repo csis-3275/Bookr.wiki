@@ -11,8 +11,8 @@
 ![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
 # Whitebox Testing
 1. Unit Test for Entities
-User Unit Test
-![user unit test](images/User_UnitTest.PNG)
+User Unit Test<br>
+![Unit Test User](https://github.com/csis-3275/Bookr/blob/develop_beta/images/User_UnitTest.PNG)<br>
 2. Integration Test
 3. System Test
 
