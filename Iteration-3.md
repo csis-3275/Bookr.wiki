@@ -10,6 +10,9 @@
 # Database Diagrams
 ![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
 # Whitebox Testing
+1. Unit Test for Entities
+2. Integration Test
+3. System Test
 
 # Security Risk Analysis
 
