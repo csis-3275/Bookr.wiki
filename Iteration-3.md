@@ -16,11 +16,11 @@ User Unit Test<br>
 
 Room Unit Test<br>
 ![Unit Test Room](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Room_UnitTest.PNG)<br>
-)<br><br>
+<br><br>
 
 Reservation Unit Test<br>
 ![Unit Test Reservation](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Reservation_UnitTest.PNG)<br>
-)<br><br>
+<br><br>
 
 
 2. Integration Test
