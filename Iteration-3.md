@@ -3,7 +3,8 @@
 # Use Cases
 ![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
 # State Diagrams
-
+![Membership](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_Membership.PNG)
+![Pause account](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_PauseAccount.PNG)
 # Activity Diagrams
 
 # Database Diagrams
