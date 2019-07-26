@@ -7,7 +7,6 @@
 # State Diagrams
 ![Membership](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_Membership.PNG)
 ![Pause account](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_PauseAccount.PNG)
-# Activity Diagrams
 
 # Database Diagrams
 ![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
