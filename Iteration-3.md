@@ -1,7 +1,9 @@
 # CRC Cards
 [CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 # Use Cases
-![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
+![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)<br/>
+[Use case: User wants to change membership](https://github.com/csis-3275/Bookr/blob/iteration3/reservation/documents/Iteration3_Use_Case1.docx)<br/>
+[Use case: User wants to pause subscription](https://github.com/csis-3275/Bookr/blob/iteration3/reservation/documents/Iteration3_Use_Case2.docx)
 # State Diagrams
 ![Membership](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_Membership.PNG)
 ![Pause account](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration3_StateDiagram_PauseAccount.PNG)
@@ -27,6 +29,6 @@ Reservation Unit Test<br>
 3. System Test
 
 # Security Risk Analysis
-
+[Security Risk Analysis](https://github.com/csis-3275/Bookr/blob/iteration3/reservation/documents/Security_Risk_Analysis.docx)
 # Metrics and Measurements
 
