@@ -24,7 +24,7 @@ Reservation Unit Test<br>
 <br><br>
 
 
-2. Integration Test
+2. Integration Test<br>
 User Controller Integration Test<br>
 ![User Controller Integration Test](https://github.com/csis-3275/Bookr/blob/develop_beta/images/UserController_IntegrationTest.PNG)<br>
 
