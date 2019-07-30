@@ -1,5 +1,6 @@
 # CRC Cards
-[CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
+![CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)<br>
+
 # Use Cases
 Use Case 3 - User wants to cancel a booking<br>
 ![Use Case 3 - User wants to cancel a booking](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase1.PNG)<br><br>
