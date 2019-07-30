@@ -1,8 +1,11 @@
 # CRC Cards
 [CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)
 # Use Cases
-[Use Case 3 - User wants to cancel a booking](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase1.PNG)<br/> 
-[Use Case 4 - User wants to sign up and log in ](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase2.PNG)<br/> 
+Use Case 3 - User wants to cancel a booking<br>
+![Use Case 3 - User wants to cancel a booking](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase1.PNG)<br>
+Use Case 4 - User wants to sign up and log in<br>
+![Use Case 4 - User wants to sign up and login](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase2.PNG)<br>
+
 ![Use Case Diagram](https://github.com/csis-3275/Bookr/blob/develop/image/Use_Case.PNG)
 # State Diagrams
 ![Cancel Reservation](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_ReservDelete_SateDiagramPNG.PNG)<br/>
