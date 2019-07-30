@@ -1,6 +1,6 @@
 # CRC Cards
-![CRC Cards](https://github.com/csis-3275/room-booking-app/blob/develop/image/CRC_Diagram.pdf)<br>
-
+![CRC Card Part1](https://github.com/csis-3275/Bookr/blob/develop_beta/images/CRC_Card1.PNG)<br>
+![CRC Card Part2](https://github.com/csis-3275/Bookr/blob/develop_beta/images/CRC_Card2.PNG)<br><br>
 # Use Cases
 Use Case 3 - User wants to cancel a booking<br>
 ![Use Case 3 - User wants to cancel a booking](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UserCase1.PNG)<br><br>
@@ -31,7 +31,8 @@ Use Case Diagram<br>
 ![Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UpdateReservation_SequenceDiagram.PNG)<br/><br/>
 
 # Risk Register
-[Risk Register](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/Risk%20Register.xlsx)
+![Risk Register](https://github.com/csis-3275/Bookr/blob/develop_beta/images/RiskRegister.PNG)<br/><br/>
+
 # Blackbox Testing
 
 # Metrics and Measurements
