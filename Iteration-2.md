@@ -16,11 +16,19 @@ Use Case Diagram<br>
 ![SignUp Diagram](https://github.com/csis-3275/room-booking-app/blob/develop/image/Iteration2_ActivityDiagram_SignUp.PNG)</br>
 # Database Diagrams
 ![Iteration2 Database Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/iteration2_database_diagram.PNG)
+
 # Sequence Diagrams
-[Iteration1 : Create Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/CreateReservation_SequenceDiagram.simp) <br/>
-[Iteration1 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/DeleteReservation_SequenceDiagram.simp) <br/>
-[Iteration2 : Sign Up and Edit Profile Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/SignUp_Edit_SequenceDiagram.simp) <br/>
-[Iteration2 : Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/UpdateReservation_SequenceDiagram.simp) <br/>
+[Iteration1 : Create Reservation Sequence Diagram]<br/>
+![Create Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_CreateReservation_SequenceDiagram.PNG)<br/><br/>
+
+[Iteration1 : Update Reservation Sequence Diagram]<br/>
+![Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UpdateReservation_SequenceDiagram.PNG)<br/><br/>
+
+[Iteration2 : Sign Up and Edit Profile Sequence Diagram]<br/>
+![Sign Up and Edit Profile Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_SignUp%20and%20Edit%20Profile%20Sequence%20Diagram_SequenceDiagram.PNG)<br/><br/>
+
+[Iteration2 : Update Reservation Sequence Diagram]<br/>
+![Update Reservation Sequence Diagram](https://github.com/csis-3275/Bookr/blob/develop_beta/images/Iteration2_UpdateReservation_SequenceDiagram.PNG)<br/><br/>
 
 # Risk Register
 [Risk Register](https://github.com/csis-3275/Bookr/blob/develop_beta/documents/Risk%20Register.xlsx)
