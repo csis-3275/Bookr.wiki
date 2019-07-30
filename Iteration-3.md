@@ -25,6 +25,16 @@ Reservation Unit Test<br>
 
 
 2. Integration Test
+User Controller Integration Test<br>
+![User Controller Integration Test](https://github.com/csis-3275/Bookr/blob/develop_beta/images/UserController_IntegrationTest.PNG)<br>
+
+Room Controller Integration Test<br>
+![Room Controller Integration Test](https://github.com/csis-3275/Bookr/blob/develop_beta/images/RoomController_IntegrationTest.PNG)<br>
+
+Reservation Controller Integration Test<br>
+![Reservation Controller Integration Test](https://github.com/csis-3275/Bookr/blob/develop_beta/images/ReservationController_IntegrationTest.PNG)<br>
+
+
 3. System Test
 
 # Security Risk Analysis
