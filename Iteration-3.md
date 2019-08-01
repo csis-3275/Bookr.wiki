@@ -35,7 +35,9 @@ Reservation Controller Integration Test<br>
 ![Reservation Controller Integration Test](https://github.com/csis-3275/Bookr/blob/develop_beta/images/ReservationController_IntegrationTest.PNG)<br>
 
 
-3. System Test
+3. System Test<br>
+Create a user, get user, create a reservation, delete user<br>
+![SystemTest](https://github.com/csis-3275/Bookr/blob/develop_beta/images/SystemTest.PNG)
 
 # Security Risk Analysis
 [Security Risk Analysis](https://github.com/csis-3275/Bookr/blob/iteration3/reservation/documents/Security_Risk_Analysis.docx)
@@ -43,4 +45,4 @@ Reservation Controller Integration Test<br>
 * Over 90% of issues completed
 * Bugs in the previous version fixed
 * Completion of 2 use cases
-Goal: completion of all 6 use cases, functional webapp
+Goal: completion of all 6 use cases, functional web app
